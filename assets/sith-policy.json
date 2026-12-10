@@ -11,7 +11,7 @@
   ],
   "branch_count": 2,
   "status": "COMPLIANT",
-  "evaluated_at": "2026-12-09T17:57:36Z",
-  "workflow_run": "https://github.com/TrentBest/FSM_COS_Benchmarks/actions/runs/48367931391",
-  "triggering_commit": "7a13e6cf783bb5ead7d77fae3e0280c0320421a7"
+  "evaluated_at": "2026-12-10T19:45:24Z",
+  "workflow_run": "https://github.com/TrentBest/FSM_COS_Benchmarks/actions/runs/48631846218",
+  "triggering_commit": "2be29ada1bb78a70a85a0290b338ed490d3131cd"
 }
